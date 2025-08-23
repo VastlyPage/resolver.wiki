@@ -1,4 +1,18 @@
 ## Tutorial: How to Add Text Records to Your .hl Domain
+In this tutorial we will be covering how to setup your .hl domain so you can serve content on the Hyperliquid Internet. We need to own a .hl name before we proceed. In the meantime, you can read along to understand the system.
+
+1. Go to https://app.hlnames.xyz/ and search for your domain
+<img alt="image" src="https://github.com/user-attachments/assets/448a4e81-3606-4e17-8167-4c001f23732c" />
+2. Then, expand the Text Records
+<img alt="image" src="https://github.com/user-attachments/assets/9739a737-68e3-4b8d-a9fe-34997f769afa" />
+3. Click the Edit button
+<img alt="image" src="https://github.com/user-attachments/assets/f177ac9b-a2cc-44d4-9161-5f83450c911e" />
+Here, you will be able to add or edit a key and its value.
+<img alt="image" src="https://github.com/user-attachments/assets/67b560a2-e874-4488-9b8c-1b869d270f09" />
+4. When you're done with editing your domain text records, you can click the Update Record button. This will prompt you to sign a new HyperEVM transaction.
+<img alt="image" src="https://github.com/user-attachments/assets/35e1302e-ea9d-4a3e-ae6e-8ccf607d04a9" />
+
+
 
 ## A Record
 In web2, you might be familiar with A record available in most Domain Name Servers. An A record inside a domain holds an IPv4 address, which is like a detailed home address of a server while your domain is its alias.
